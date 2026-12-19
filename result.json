@@ -1,0 +1,103 @@
+{
+  "version": "2.1.3",
+  "generatedAt": "2026-12-19T02:56:22.168Z",
+  "config": {
+    "repoScope": "owned",
+    "langScope": "owned_plus_contributed",
+    "enableLinesChanged": false,
+    "linesChangedMaxRepos": 30,
+    "linesChangedTimeoutMs": 20000,
+    "linesChangedModuleBudgetMs": 120000,
+    "linesChangedMaxRetries": 5,
+    "metricOwners": [
+      "mkgp-dev",
+      "ternilabs"
+    ],
+    "excludedRepos": [],
+    "excludedLangs": []
+  },
+  "summary": {
+    "name": "Mark Pelayo",
+    "login": "mkgp-dev",
+    "repoCount": 33,
+    "stars": 3,
+    "forks": 8,
+    "contributions": 3046,
+    "views": 38,
+    "languages": {
+      "PHP": {
+        "size": 1135191,
+        "occurrences": 1,
+        "color": "#4F5D95",
+        "prop": 4.417494350255444
+      },
+      "CSS": {
+        "size": 1776389,
+        "occurrences": 27,
+        "color": "#663399",
+        "prop": 6.912659077948925
+      },
+      "JavaScript": {
+        "size": 3070673,
+        "occurrences": 25,
+        "color": "#f1e05a",
+        "prop": 11.94924962317525
+      },
+      "HTML": {
+        "size": 233159,
+        "occurrences": 21,
+        "color": "#e34c26",
+        "prop": 0.9073174163741689
+      },
+      "C": {
+        "size": 32294,
+        "occurrences": 1,
+        "color": "#555555",
+        "prop": 0.1256692156184724
+      },
+      "Python": {
+        "size": 568360,
+        "occurrences": 3,
+        "color": "#3572A5",
+        "prop": 2.2117221585717153
+      },
+      "TypeScript": {
+        "size": 18679175,
+        "occurrences": 18,
+        "color": "#3178c6",
+        "prop": 72.68834057875083
+      },
+      "EJS": {
+        "size": 68266,
+        "occurrences": 4,
+        "color": "#a91e50",
+        "prop": 0.26565103961759573
+      },
+      "Shell": {
+        "size": 116834,
+        "occurrences": 1,
+        "color": "#89e051",
+        "prop": 0.45464907219819795
+      },
+      "Dockerfile": {
+        "size": 13548,
+        "occurrences": 1,
+        "color": "#384d54",
+        "prop": 0.052720831522854526
+      },
+      "Tape": {
+        "size": 3733,
+        "occurrences": 1,
+        "color": "#000000",
+        "prop": 0.014526635966549746
+      }
+    },
+    "linesChanged": {
+      "additions": 0,
+      "deletions": 0,
+      "isPartial": false
+    },
+    "activityMetricLabel": "Merged pull requests",
+    "activityMetricValue": 186
+  }
+}
